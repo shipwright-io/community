@@ -1,12 +1,11 @@
 # The OWNERS file lists individuals who are allowed to approve pull requests by prow
 
 approvers:
-- qu1queee
+- adambkaplan
 - SaschaSchwarze0
 - IrvingMg
 
 reviewers:
-- qu1queee
 - SaschaSchwarze0
 - HeavyWombat
 - IrvingMg
@@ -15,9 +14,11 @@ reviewers:
 emeritus_approvers:
 - adambkaplan # 2026-06-17
 - sbose78
+- qu1queee # 2026-12-15
 
 emeritus_reviewers:
 - sbose78
 - gabemontero
 - ImJasonH
 - otaviof # 2024-05-24
+- qu1queee # 2026-12-15
