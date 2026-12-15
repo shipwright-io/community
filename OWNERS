@@ -2,20 +2,20 @@
 
 approvers:
 - adambkaplan
-- qu1queee
 - SaschaSchwarze0
 
 reviewers:
-- qu1queee
 - SaschaSchwarze0
 - adambkaplan
 - HeavyWombat
 
 emeritus_approvers:
 - sbose78
+- qu1queee # 2026-12-15
 
 emeritus_reviewers:
 - sbose78
 - gabemontero
 - ImJasonH
 - otaviof # 2024-05-24
+- qu1queee # 2026-12-15
