@@ -3,13 +3,16 @@
 approvers:
 - adambkaplan
 - SaschaSchwarze0
+- IrvingMg
 
 reviewers:
 - SaschaSchwarze0
-- adambkaplan
 - HeavyWombat
+- IrvingMg
+- kaizakin
 
 emeritus_approvers:
+- adambkaplan # 2026-06-17
 - sbose78
 - qu1queee # 2026-12-15
 
